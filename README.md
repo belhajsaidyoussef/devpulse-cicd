@@ -26,6 +26,7 @@ projet_cicd_guidé/
 └── README.md                     ← Ce fichier
 ```
 
+
 ---
 
 ## 🚀 Mise en place — Étape par étape
